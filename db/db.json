@@ -1,0 +1,179 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "fullName": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "fullName": "Juan User",
+      "email": "user@task.com",
+      "password": "123",
+      "role": "user",
+      "phone": "123123",
+      "department": "adas",
+      "level": "1213",
+      "date": "2/2/2026"
+    },
+    {
+      "id": "bbf7",
+      "fullName": "aa",
+      "email": "awdaadds@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "4dd3",
+      "fullName": "yo",
+      "email": "yo@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "tasks": [],
+      "phone": "12",
+      "department": "wdda",
+      "level": "1",
+      "date": "2/2/2026"
+    },
+    {
+      "id": "f3ef",
+      "fullName": "nice",
+      "email": "nice@gmail.com",
+      "password": "123",
+      "role": "user",
+      "tasks": [],
+      "phone": "123123",
+      "department": "adas",
+      "level": "1213",
+      "date": "2/2/2026"
+    },
+    {
+      "id": "7ec0",
+      "fullName": "juandavid",
+      "email": "juanda@gmail.com",
+      "password": "123",
+      "role": "user",
+      "tasks": [],
+      "phone": "123123",
+      "department": "adas",
+      "level": "1213",
+      "date": "2/2/2026",
+      "complexTasks": [
+        {
+          "id": 1770078468267,
+          "title": "action the carts",
+          "category": "Design",
+          "priority": "Low",
+          "date": "2026-02-07",
+          "status": "Completed"
+        },
+        {
+          "id": 1770078503227,
+          "title": "action the carts",
+          "category": "Computer Science",
+          "priority": "Low",
+          "date": "2026-02-15",
+          "status": "In Progress"
+        }
+      ]
+    },
+    {
+      "id": "dba7",
+      "fullName": "pedrito",
+      "email": "pedrito@gmail.com",
+      "password": "123",
+      "role": "user",
+      "tasks": [],
+      "date": "2/2/2026",
+      "phone": "3232321323",
+      "department": "antioquia",
+      "level": "senior",
+      "complexTasks": [
+        {
+          "id": 1770078481234,
+          "title": "action the carts",
+          "category": "Physics",
+          "priority": "Low",
+          "date": "2026-02-13",
+          "status": "In Progress"
+        }
+      ]
+    },
+    {
+      "id": "7e12",
+      "fullName": "pedrito2",
+      "email": "pedrito1@gmail.com",
+      "password": "eee",
+      "role": "user",
+      "tasks": [],
+      "date": "2/2/2026"
+    },
+    {
+      "id": "62a7",
+      "fullName": "pedrito4",
+      "email": "pedrito4@gmail.com",
+      "password": "123",
+      "role": "user",
+      "tasks": [],
+      "date": "2/2/2026",
+      "complexTasks": [
+        {
+          "id": 1770068203314,
+          "title": "action the carts",
+          "category": "Design",
+          "priority": "High",
+          "date": "2026-02-08",
+          "status": "Completed"
+        }
+      ],
+      "phone": "123213",
+      "department": "antioquia",
+      "level": "senior"
+    },
+    {
+      "id": "ef0e",
+      "fullName": "EL Muñe",
+      "email": "mune@gmail.com",
+      "password": "123",
+      "role": "user",
+      "tasks": [],
+      "date": "2/2/2026",
+      "phone": "123213",
+      "department": "antioquia",
+      "level": "senior",
+      "complexTasks": [
+        {
+          "id": 1770079665779,
+          "title": "action the carts",
+          "category": "Literature",
+          "priority": "Low",
+          "date": "2026-02-22",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "81aa",
+      "fullName": "example",
+      "email": "axample@gmail.com",
+      "password": "qqq",
+      "role": "user",
+      "tasks": [],
+      "date": "2/2/2026",
+      "phone": "123213",
+      "department": "antioquia",
+      "level": "senior",
+      "complexTasks": [
+        {
+          "id": 1770081491696,
+          "title": "action the carts",
+          "category": "Physics",
+          "priority": "Low",
+          "date": "2026-02-08",
+          "status": "Completed"
+        }
+      ]
+    }
+  ]
+}
